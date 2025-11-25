@@ -21,7 +21,7 @@ Route::get('/', function () {
 // 📌 Dashboard
 Route::get('/dashboard', function () {
     return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
+})->middleware(['auth',])->name('dashboard');
 
 // 🔒 Autentikasi & Profil
 Route::middleware('auth')->group(function () {

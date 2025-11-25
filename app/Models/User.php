@@ -34,10 +34,10 @@ class User extends Authenticatable
         ];
     }
 
-    public function getAuthIdentifierName()
-    {
-        return 'email';
-    }
+    // public function getAuthIdentifierName()
+    // {
+    //     return 'email';
+    // }
 
     // Relasi
     public function kegiatan()
